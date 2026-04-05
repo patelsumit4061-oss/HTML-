@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(71, 92, 184);
+
+}
+
+/* 
+Header Part */
+
+header {
+    padding: 20px;
+    text-align: center;
+    background-color: rebeccapurple;
+}
+
+header h1 {
+    margin: 0;
+    color: rgb(223, 223, 228);
+}
+
+/* button Section */
+
+.back-btn {
+    margin: 20px;
+    display: inline;
+    text-decoration: none;
+    background-color: yellow;
+    font-weight: bold;
+    color: black;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    padding: 40px;
+
+}
+
+.card {
+    background-color: rgb(65, 66, 119);
+    border-radius: 10px;
+    box-shadow: 10px 20px rgb(39, 39, 63);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translate(20px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+}
+
+.card-container {
+    padding: 20px;
+}
+
+.card h3 {
+    margin: 0 0 10px;
+}
+
+.card p {
+    font-size: large;
+    color: bisque;
+}
+
+/* button */
+
+.btn {
+    display: inline-block;
+    color: rgb(42, 42, 211);
+    background: rgb(4, 4, 8);
+    text-decoration: none;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 10px 10px;
+
+}
+
+.btn:hover {
+    background: rgb(54, 54, 59);
+
+}
+
+/* footer part */
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px 10px;
+    width: 100%;
+}
